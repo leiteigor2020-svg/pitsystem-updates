@@ -1,16 +1,19 @@
 {
-  "version": "1.16.9",
+  "version": "1.21.0",
   "platform": "windows-x64",
   "channel": "beta",
   "mandatory": false,
   "notes": [
-    "Frente de caixa: a lista \"Itens da venda\" mostra mais produtos ao mesmo tempo e não fica mais cortada em telas menores.",
-    "A setinha do teclado e a barra de rolagem mostram todos os produtos da venda.",
-    "O último produto lido sempre aparece na lista.",
+    "NFC-e (modelo 65): na Frente de caixa, a opção \"NFC-e · F9\" emite a nota da venda. A venda é salva antes; se a internet ou a SEFAZ demorarem, o recibo sai na hora e a nota segue sozinha na fila, sem duplicar.",
+    "O leitor de código de barras continua livre durante a emissão: o que for lido vai para a próxima venda.",
+    "Nova página Fiscal: notas pendentes ou rejeitadas, números a inutilizar, numeração, exportação dos XMLs do mês e auditoria.",
+    "Configuração fiscal protegida por PIN de administrador, com perfis fiscais que só valem em produção depois de validados pelo contador. Toda instalação começa em homologação, sem valor fiscal.",
+    "Cupom NFC-e de 58 e 80 mm com QR Code. Vendas sem NFC-e continuam com o recibo não fiscal, como antes.",
+    "Esta atualização faz um backup e atualiza a estrutura do banco de dados automaticamente.",
     "Preserva dados existentes, configurações e o mecanismo de atualização remota."
   ],
-  "target": "packages/ParafusoGestor-1.16.9-windows-x64.zip",
-  "sha256": "3424b79ce98c8430bca459778bd42ef4cf1056a65a3accf5fc7172552ec2acff",
-  "size": 116162369,
-  "database_version": 7
+  "target": "packages/ParafusoGestor-1.21.0-windows-x64.zip",
+  "sha256": "362a867426599d2cae631ba520a9c8462d6e006ebc10a021c26208a52b4bd1b9",
+  "size": 117317851,
+  "database_version": 14
 }
