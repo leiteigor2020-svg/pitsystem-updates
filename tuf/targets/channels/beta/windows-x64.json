@@ -1,19 +1,22 @@
 {
-  "version": "1.21.0",
+  "version": "1.22.0",
   "platform": "windows-x64",
   "channel": "beta",
   "mandatory": false,
   "notes": [
-    "NFC-e (modelo 65): na Frente de caixa, a opção \"NFC-e · F9\" emite a nota da venda. A venda é salva antes; se a internet ou a SEFAZ demorarem, o recibo sai na hora e a nota segue sozinha na fila, sem duplicar.",
-    "O leitor de código de barras continua livre durante a emissão: o que for lido vai para a próxima venda.",
-    "Nova página Fiscal: notas pendentes ou rejeitadas, números a inutilizar, numeração, exportação dos XMLs do mês e auditoria.",
-    "Configuração fiscal protegida por PIN de administrador, com perfis fiscais que só valem em produção depois de validados pelo contador. Toda instalação começa em homologação, sem valor fiscal.",
-    "Cupom NFC-e de 58 e 80 mm com QR Code. Vendas sem NFC-e continuam com o recibo não fiscal, como antes.",
+    "NF-e (modelo 55) para vendas a empresas — NESTA VERSÃO FUNCIONA SÓ EM HOMOLOGAÇÃO: as notas são de teste, sem valor fiscal. A emissão real virá numa próxima versão, depois da configuração com o contador (CFOP, CSOSN, NCM dos produtos e certificado digital).",
+    "Com o sistema em produção, nada muda no caixa: a opção de NF-e não aparece no Histórico de vendas e a NFC-e continua exatamente como antes.",
+    "Em homologação, o Histórico de vendas ganha \"Emitir NF-e\" para vendas concluídas com cliente. Antes de usar qualquer número, a NF-e confere o cadastro do cliente, o regime da empresa, os impostos e as parcelas, e mostra o que falta corrigir.",
+    "NF-e autorizada em homologação: abrir o DANFE, salvar o XML e enviar por e-mail.",
+    "Cadastro de clientes: Inscrição Estadual e indicação de contribuinte do ICMS.",
+    "Configuração fiscal: natureza da operação e série própria da NF-e (diferente da série da NFC-e).",
+    "Histórico de vendas: mais espaço entre os botões do topo e \"Exportar histórico CSV\" no alto da página.",
+    "Corrige uma falha rara na Frente de caixa ao redimensionar ou maximizar a janela.",
     "Esta atualização faz um backup e atualiza a estrutura do banco de dados automaticamente.",
     "Preserva dados existentes, configurações e o mecanismo de atualização remota."
   ],
-  "target": "packages/ParafusoGestor-1.21.0-windows-x64.zip",
-  "sha256": "362a867426599d2cae631ba520a9c8462d6e006ebc10a021c26208a52b4bd1b9",
-  "size": 117317851,
-  "database_version": 14
+  "target": "packages/ParafusoGestor-1.22.0-windows-x64.zip",
+  "sha256": "eb094342b7d8426e24460c53d4981a3dc5e55672cd2460437cf112d6de39db25",
+  "size": 117368616,
+  "database_version": 15
 }
