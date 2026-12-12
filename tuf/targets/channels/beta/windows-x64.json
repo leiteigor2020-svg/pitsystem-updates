@@ -1,22 +1,20 @@
 {
-  "version": "1.22.0",
+  "version": "1.23.0",
   "platform": "windows-x64",
   "channel": "beta",
   "mandatory": false,
   "notes": [
-    "NF-e (modelo 55) para vendas a empresas — NESTA VERSÃO FUNCIONA SÓ EM HOMOLOGAÇÃO: as notas são de teste, sem valor fiscal. A emissão real virá numa próxima versão, depois da configuração com o contador (CFOP, CSOSN, NCM dos produtos e certificado digital).",
-    "Com o sistema em produção, nada muda no caixa: a opção de NF-e não aparece no Histórico de vendas e a NFC-e continua exatamente como antes.",
-    "Em homologação, o Histórico de vendas ganha \"Emitir NF-e\" para vendas concluídas com cliente. Antes de usar qualquer número, a NF-e confere o cadastro do cliente, o regime da empresa, os impostos e as parcelas, e mostra o que falta corrigir.",
-    "NF-e autorizada em homologação: abrir o DANFE, salvar o XML e enviar por e-mail.",
-    "Cadastro de clientes: Inscrição Estadual e indicação de contribuinte do ICMS.",
-    "Configuração fiscal: natureza da operação e série própria da NF-e (diferente da série da NFC-e).",
-    "Histórico de vendas: mais espaço entre os botões do topo e \"Exportar histórico CSV\" no alto da página.",
-    "Corrige uma falha rara na Frente de caixa ao redimensionar ou maximizar a janela.",
+    "Importar nota de compra (XML): agora o código de barras (EAN) é conferido antes do vínculo com o código do fornecedor. Se os dois apontarem para produtos diferentes, o item fica pendente até você escolher.",
+    "Só entram notas autorizadas: o XML sem o protocolo de autorização é recusado, com a orientação de pedir ao fornecedor o XML autorizado (procNFe) ou baixá-lo pela chave no Portal da NF-e.",
+    "A entrada no estoque já vem marcada; desmarque se quiser só completar o cadastro fiscal (NCM, CEST e EAN).",
+    "Conversão de unidade mais clara: a tela mostra, por exemplo, \"1 CX = 1000 UN\", e sugere a quantidade quando a descrição traz \"c/1000\".",
+    "Antes de gravar, uma confirmação lista os NCM, CEST e EAN que serão trocados (antes → depois). Nada é trocado sem você marcar.",
+    "O XML de cada nota importada fica guardado no sistema: no Histórico de notas importadas, use \"Salvar XML…\". Notas importadas antes desta versão não têm o XML guardado.",
     "Esta atualização faz um backup e atualiza a estrutura do banco de dados automaticamente.",
     "Preserva dados existentes, configurações e o mecanismo de atualização remota."
   ],
-  "target": "packages/ParafusoGestor-1.22.0-windows-x64.zip",
-  "sha256": "eb094342b7d8426e24460c53d4981a3dc5e55672cd2460437cf112d6de39db25",
-  "size": 117368616,
-  "database_version": 15
+  "target": "packages/ParafusoGestor-1.23.0-windows-x64.zip",
+  "sha256": "99398942eac9eca6245db72a52e509efa5ef2352559e2cfcdbf8155e918f826f",
+  "size": 117387765,
+  "database_version": 16
 }
